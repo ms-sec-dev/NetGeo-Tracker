@@ -10,4 +10,5 @@ async def resolve_domain(domain:str, timeout:float = 5.0) -> list[str]:
     try:
         loop = asyncio.get_running_loop()
 
-
+    except:
+        pass
